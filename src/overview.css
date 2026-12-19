@@ -1,0 +1,157 @@
+
+:root{--stroke:#dbe4ef;--mute:#526682;--warn:#ab4219}
+.secure.lost i{background:#ca5d12}#connectionAlert{text-align:center;padding:10px;background:#fff5e5;color:#803c13}
+.report .rHead{padding:24px 28px 18px}.report .rHead h1{margin:10px 0 5px;font-size:27px}.report .meta{margin-bottom:16px}
+.brief5{border:1px solid #d9e4f2;border-top:3px solid #2355c4;background:#f7faff;border-radius:7px;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;padding:22px 25px;gap:35px}.brief5.caution{border-top-color:#bd531f}.choice>.link{margin:0}
+.choice>div{display:flex;align-items:center;gap:11px;font-size:14px}.choice h2{font-size:25px;letter-spacing:-.03em;margin:9px 0;color:#1e49a8}.choice p{color:#455a72;line-height:1.6;font-size:14px;max-width:42em}.choice button{margin-top:13px;padding:6px 13px;min-height:32px;font-size:13px}
+.brief5.caution .choice h2,.over{color:var(--warn)}.exposure{border-left:1px solid #d7e2f2;padding:6px 2px 6px 32px}.miniTitle{font-size:13px;color:#4f6686}.exposure .between{font-size:15px;font-weight:600;flex-wrap:wrap;gap:6px}.fig{display:flex;gap:9px;align-items:baseline;flex-wrap:wrap;font-size:14px;color:var(--mute);margin:6px 0 12px}.fig strong{font-size:32px;letter-spacing:-.025em;color:#122945;line-height:1.35}
+.benchmark{height:10px;background:#e0e7f4;position:relative;border-radius:3px;overflow:hidden}.benchmark div{height:100%;background:#2b61c9}.benchmark i{display:block;position:absolute;inset:0 0 0 auto;background:#d25a21;border-left:2px solid white}
+.timeLine{display:flex;flex-wrap:wrap;justify-content:space-between;font-size:14px;margin-top:14px;color:#516783}.timeLine b{color:#243b59;font-size:14px}.judgement{font-size:14px;border-bottom:1px solid var(--line);padding:12px 0}.judgement summary,.proofFold summary{color:#254b82;font-weight:550;cursor:pointer}.why5{margin:7px 0 12px;color:#314a61}.sourceBar{margin-top:13px}.gatewayTip{margin:3px 0 0;font-size:12px}.sourceBar b{font-size:13px;color:#566d87}.reportTabs{display:flex;align-items:center;gap:25px;position:sticky;top:0;background:var(--bg);padding:17px 4px;flex-wrap:wrap;z-index:3}.reportTabs a,.toPlan{font-size:14px;font-weight:560;color:#204b9c;text-decoration:none}.reportTabs a:hover,.toPlan:hover{text-decoration:underline;text-underline-offset:5px}
+.ledger,.facts5{padding:23px 28px}.ledger h2,.facts5 h2{font-size:21px}.ledger p{color:var(--slate);font-size:13px;margin:5px 0 16px}.facts5{margin-top:20px}.cand{display:grid;grid-template-columns:1.45fr .8fr 1.12fr .87fr .64fr .47fr;gap:10px;align-items:center;border-top:1px solid #e4eaf3;padding:15px 12px;font-size:14px;text-align:right}
+.cand.head{background:#f2f6fa;color:#516984;font-size:13px;padding:10px 12px;border:0}.cand .agent,.cand.head>span:first-child{text-align:left;font-weight:600}.cand .agent small{font-size:12px;font-weight:520;color:#6f829e;margin-right:11px}.within{color:#244893}.noInfo{color:#63728b;font-size:13px}.toPlan{white-space:nowrap;font-size:13px}.toPlan .icon{margin-left:3px}.cand:not(.head):hover{background:#f9fbff}
+.report article[id],.report section[id],.plans .plan{scroll-margin-top:72px}.plan:target,.ledger:target,.facts5:target{outline:2px solid #87a9df;outline-offset:2px}.proofFold{margin-top:12px}.proofFold summary{font-size:14px;margin-bottom:10px}.evReport{overflow-wrap:anywhere}
+#sourcesBox[data-view=list]{width:min(985px,95vw)}.evQueue{display:flex;gap:14px;justify-content:space-between;align-items:center;flex-wrap:wrap;background:#fff5eb;border-radius:5px;padding:13px 15px;border-left:3px solid #bd5321;margin-bottom:16px}.evQueue strong{font-size:15px;color:#873309}.evQueue>div{flex:1;min-width:175px}#sourcesBox .evQueue p{font-size:13px;color:#774220;margin:3px 0 0}.evQueue button{font-size:13px;min-height:34px;padding:6px 10px}.emTitle{margin:18px 0 9px}.emTitle span{font-size:13px;color:var(--slate)}
+.emHeader,.emRow{display:grid;grid-template-columns:.84fr 1.32fr 1.36fr 1.36fr .76fr 16px;gap:13px;align-items:center;text-align:left;white-space:normal;width:100%;justify-content:stretch;padding:12px 13px;font-weight:450;font-size:14px;border-bottom:1px solid #e6ecf3}.emHeader{background:#f3f6fb;color:#4e657f;font-size:13px;padding-block:9px}
+.emRow .evTag{justify-self:start}.emRow.conflict,.emRow.review{background:#fffcf8}.emRow .missing{color:#8b9eb2}.evDatum small{display:block;color:#627b96}.emRow:hover{background:#edf4ff}.emRow .icon{color:var(--mute)}.emRow.conflict b,.emRow.review b{color:#9b441b}.evTag.match,.evTag.pass{background:#edf2fc;color:#325795}.evTag.resolved{color:#126543;background:#e0f6ec}.evQuote mark{color:#153d75;background:#dce9ff;border-radius:2px;padding:1px 3px;font-weight:600}.evQuestion b{display:block;margin-bottom:3px}.evQuestion br{display:none}.evInfo{font-size:13px;margin:9px 0}.evSource{padding:7px 0}
+@media(max-width:1100px){.metrics>div{min-width:0;padding-inline:14px}.metrics strong{font-size:20px}.metrics em{font-size:12px}.metrics>div:last-child{padding-right:0}.reportTabs{gap:14px}.cand{font-size:13px;gap:7px;grid-template-columns:1.35fr .76fr 1.1fr .85fr .63fr .5fr}.cand .agent small{display:none}.brief5{gap:15px;padding:18px}.exposure{padding-left:21px}}
+@media(max-width:850px){.cand.head{display:none}.cand{display:grid;grid-template-columns:1fr 1fr;gap:9px 14px;align-items:start;padding:13px 0;text-align:left}
+.cand [data-col]:before{display:block;content:attr(data-col);font-size:12px;color:#60738a}.cand .agent{grid-column:1/-1;display:block;font-size:15px}.cand .agent small{display:inline}.toPlan{grid-row:1;grid-column:2;justify-self:end}.cand .agent{grid-row:1;padding-right:58px}.reportTabs{display:flex;flex-wrap:nowrap;overflow-x:auto;position:relative;gap:20px;padding-block:13px}.reportTabs a{white-space:nowrap}.ledger,.facts5,.report .rHead{padding:18px}.emRow,.emHeader{gap:7px;padding-inline:6px;font-size:13px}.sourceBar .row{gap:5px}.metrics>div{padding-inline:10px}.metrics strong{font-size:18px}}
+@media(max-width:735px){.metrics{display:grid;grid-template-columns:1fr 1fr;gap:16px 0}.metrics>div{padding-left:20px}.metrics>div:nth-child(odd){border-left:none;padding-left:0}.metrics strong{font-size:21px}.brief5{display:block;padding:15px}.choice h2{font-size:22px}.exposure{border:0;border-top:1px solid var(--line);padding:12px 0 0;margin-top:14px}.fig strong{font-size:24px}.fig{gap:6px}.timeLine{font-size:13px}.report .rHead h1{font-size:24px}.report .rHead,.ledger,.facts5{padding:16px 13px}.ledger h2{font-size:19px}.emHeader{display:none}.emRow{display:grid;grid-template-columns:1fr auto 16px;gap:5px 10px;padding:13px 9px}.emRow .evTag{grid-area:1/2}.emRow .icon{grid-area:1/3}.evDatum{grid-column:1/-1;display:grid;grid-template-columns:76px 1fr;gap:4px}.evDatum:before{content:attr(data-title);color:#627792}.evDatum small{grid-column:2}.evQueue{gap:9px}.evQueue>div{flex:1 1 100%}.evQueue button{font-size:13px}.evRow b{font-size:14px}.emTitle{margin-bottom:4px}.evButton{max-width:100%}.miniTitle{font-size:12px}.choice>div{align-items:flex-start;flex-wrap:wrap}.cand .agent{font-size:14px}.reportTabs{scrollbar-width:thin}.exposure .between{font-size:14px}.proofFold{font-size:13px}.report article[id],.report section[id],.plans .plan{scroll-margin-top:10px}}
+@media print{.reportTabs,.noPrint,#connectionAlert{display:none!important}.brief5,.cand,.ledger,.choice{break-inside:avoid}.ledger,.facts5{padding:15px}.emRow,.cand{font-size:11px}}
+
+.dual>.between{margin-bottom:9px;color:#172e50}.dual>.between b{font-size:20px;line-height:1.2}.scenario{margin:9px 0}.scenario>div:first-child{display:flex;justify-content:space-between;gap:6px;flex-wrap:wrap;line-height:1.5;color:#2a4360;font-size:14px}.scenario>div:first-child>span:last-child{font-weight:620}.dual small{font-size:12px;color:#536980}.scale5{height:7px;background:#dce6f4;position:relative;margin-top:6px;border-radius:2px}.scale5 i{display:block;height:100%;background:#3569cd;border-radius:2px}.scale5 b{position:absolute;top:-4px;bottom:-4px;width:2px;background:#394859;box-shadow:0 0 0 1px white}
+@media(max-width:740px){.dual>.between b{font-size:17px}.scenario>div:first-child{font-size:13px}.dual small{font-size:11px}}
+
+/* Appearance controls are screen-only. Keep the original palette for print. */
+ui-appearance {
+  display:inline-flex; position:relative; flex:none; align-items:center; gap:6px;
+  height:34px; padding:0 10px; border:1px solid color-mix(in srgb, currentColor 23%, transparent);
+  border-radius:18px; font:550 13px/1.2 system-ui,sans-serif; white-space:nowrap;
+  letter-spacing:0; color:inherit; cursor:pointer; vertical-align:middle;
+}
+ui-appearance::before {
+  content:""; box-sizing:border-box; width:14px; height:14px; border:1.5px solid;
+  border-radius:50%; background:linear-gradient(90deg,currentColor 50%,transparent 50%);
+}
+ui-appearance:hover { background:color-mix(in srgb,currentColor 8%,transparent) }
+ui-appearance:focus-within { outline:2px solid currentColor; outline-offset:2px }
+html body ui-appearance > select {
+  position:absolute!important; inset:0!important; margin:0!important; opacity:0!important;
+  width:100%!important; min-width:0!important; height:100%!important; min-height:0!important;
+  display:block!important; cursor:pointer; padding:0!important; font-size:16px; z-index:1;
+}
+@media(max-width:540px) {
+  ui-appearance {font-size:12px; height:32px; padding:0 7px; gap:4px}
+  ui-appearance::before {width:12px; height:12px}
+}
+@media(max-width:375px) {ui-appearance::before {display:none}}
+@media print {ui-appearance {display:none!important}}
+
+@media screen {
+  :root[data-ui=light] {
+    color-scheme:light; --ui-page:#f5f6f8; --ui-card:#fff; --ui-soft:#edf0f3;
+    --ui-text:#17191c; --ui-muted:#505a65; --ui-line:#d1d7dd; --ui-hit:#e0e6ed;
+    --ui-accent:#2059a4; --ui-good:#116547; --ui-warn:#983917; --ui-action:#20242b;
+    --ui-okbg:#e5f5ed; --ui-warnbg:#ffefe3; --ui-on:#fff;
+  }
+  :root[data-ui=dark] {
+    color-scheme:dark; --ui-page:#101113; --ui-card:#1b1d21; --ui-soft:#25282e;
+    --ui-text:#f3f5f7; --ui-muted:#b8c0ca; --ui-line:#414750; --ui-hit:#343c48;
+    --ui-accent:#aacaFF; --ui-good:#81dfb4; --ui-warn:#ffb68f; --ui-action:#f0f2f6;
+    --ui-okbg:#16382e; --ui-warnbg:#462d20; --ui-on:#16181a;
+  }
+  :root[data-ui], :root[data-ui] body {background:var(--ui-page);color:var(--ui-text)}
+  :root[data-ui] dialog {background:var(--ui-card);color:var(--ui-text);border-color:var(--ui-line)}
+  :root[data-ui] :is(input:not([type=range],[type=color],[type=radio],[type=checkbox]),textarea,select) {
+    color:var(--ui-text);background-color:var(--ui-card);border-color:var(--ui-line)
+  }
+  :root[data-ui] :is(input,textarea)::placeholder {color:var(--ui-muted);opacity:1}
+  :root[data-ui] ui-appearance {color:var(--ui-text)}
+  :root[data-ui] :focus-visible {outline:2px solid var(--ui-accent);outline-offset:2px}
+  :root[data-ui] ui-appearance:focus-within {outline-color:var(--ui-accent)}
+
+  :root[data-ui], :root[data-ui] body {
+    --ink:var(--ui-text);
+    --deep:var(--ui-text);
+    --green:var(--ui-accent);
+    --slate:var(--ui-muted);
+    --wash:var(--ui-soft);
+    --line:var(--ui-line);
+    --lime:var(--ui-hit);
+    --bg:var(--ui-page);
+    --stroke:var(--ui-line);
+    --mute:var(--ui-muted);
+    --warn:var(--ui-warn);
+  }
+  :root[data-ui] :is(
+    #header, .case, .box, .white,
+    .light, .featured, .currentWork, .caseTable,
+    #sourcesBox .evQuote, .report .focus, .tqRoot, .tqBatchHead,
+    .tqBtn, .tqBatchRecords div, .evStart, .evItem,
+    .evPageBtn, .report #proofBanner .evBar, .evBar .evTabs, #promptText
+  ) {background:var(--ui-card)}
+  :root[data-ui] :is(
+    .priceInfo, .totals, .brief5, .cand.head,
+    .emHeader, .art, .tr.labelrow, .now,
+    .evCounts, .evInfo, .evNote, .evQuestion,
+    .evReplace, .evLabels, .tqBatch, .challenge,
+    .hintBox, .target, .evSrcTag, .evScroll,
+    .evUpload, .report .gate, .tqBtn:disabled, .tqBatchRecords th,
+    .evTag, .tr i, .benchmark, .scale5,
+    .progress, .case .tile, th, .response,
+    .reportTabs
+  ) {background:var(--ui-soft)}
+  :root[data-ui] :is(
+    .chip.best, .chip:hover, .facts button.current, .facts button:hover:not(:disabled),
+    .light:hover, .white:hover, .response:hover, .cand:not(.head):hover,
+    .tr:hover:not(.labelrow), .emRow:hover, .report .plan:first-child .between span, .evItem:hover,
+    .evPageBtn:hover, .evQuote mark, .tqApproval .tqSigned, .tqBtn:hover:not(:disabled)
+  ) {background:var(--ui-hit)}
+  :root[data-ui] :is(
+    .white, .light, .featured, .currentWork,
+    .caseTable, .report, .case, .box,
+    .heading h1, .heading h2, .pageHead h1, .ledger h2,
+    .tab, .tqBtn, .evItem, .chip,
+    .facts button, .cand, .evTag, .emHeader,
+    .tqBatch, .brief5, .response, .evQuote mark,
+    .priceInfo, .tr, .now, .evSrcTag,
+    .challenge, .tile
+  ) {color:var(--ui-text)}
+  :root[data-ui] :is(
+    .quiet, .secure, .brand span, .slate,
+    .heading p, .tr.labelrow, .cand.head, .evItem small,
+    .evInfo, .muted, .currentWork p, .evNote,
+    .evQuestion, .tqRules, .tqPrivacy, .emTitle span,
+    .emRow small, .tqEntry span, .gatewayTip, .ledger p,
+    th
+  ) {color:var(--ui-muted)}
+  :root[data-ui] :is(
+    .solid, .tqBtn.tqPrimary, .tqPrimary, .tqSwitcher button[aria-pressed=true],
+    #msg
+  ) {background:var(--ui-action);color:var(--ui-on)}
+  :root[data-ui] :is(
+    .evTag.pass, .evTag.match, .evTag.resolved, .tqTitle b,
+    .tqResult, .tqBadge, .fit, .tqSigned
+  ) {background:var(--ui-okbg);color:var(--ui-good)}
+  :root[data-ui] :is(
+    .report .gate.bad, .evNotice, .fit.warn, .tqCheck[data-tqbad=true] .tqResult,
+    .evQueue, .emRow.conflict, .emRow.review, .evTag.conflict,
+    .evTag.alert, .evTag.err, .evTag.review, .tqBadge[data-tqbad=true],
+    .tqCheck[data-tqbad=true] .tqTitle b, .tqEntry:has(input[aria-invalid=true]), #connectionAlert
+  ) {background:var(--ui-warnbg);color:var(--ui-warn)}
+
+  :root[data-ui] .tab.active,:root[data-ui] .chip.best,:root[data-ui] .facts button.current {color:var(--ui-accent)}
+  :root[data-ui] .header .row.slim {display:flex}
+  @media(max-width:1020px){.header .row .secure{display:none}}
+  @media(max-width:560px){.header .row.slim{gap:5px}.header .brand span{display:none}}
+
+  :root[data-ui] :is(.caseKey,.mainCase p,.metrics small,.other>.between>span,.tr small,.miniTitle,.timeLine,.cand .agent small,.noInfo,.why5,.emTitle span,.timeLine b,.proofFold p,.judgement,.proofFold,.evTabs button,.evPageBtn,.evItem span,.facts5 p,.fig) {color:var(--ui-muted)}
+  :root[data-ui] :is(.tr>b,.fig strong,.mainRec b,.plan h3,.emTitle,.judgement summary,.proofFold summary,.brief5 .choice h2,.caseKey b,.timeLine b) {color:var(--ui-text)}
+  :root[data-ui] :is(.metrics>div:last-child strong,.over,.brief5.caution .choice h2) {color:var(--ui-warn)}
+  :root[data-ui] :is(.tr .link,.evTabs button.selected,.link,.within,.miniTitle strong,.toPlan) {color:var(--ui-accent)}
+  :root[data-ui] .solid,:root[data-ui] .solid:hover {background:var(--ui-action);color:var(--ui-on)}
+
+  :root[data-ui] :is(#proofBanner .evBar,.evTabs,#sourcesBox .evBar) {background:var(--ui-card);color:var(--ui-text)}
+  :root[data-ui] :is(#daily,.choice p,.gate p:last-child,.older>div,.composerBottom,.composerBottom span,.facts span,.evCounts span,.evCounts small,.small,.small span,.between small,.gate b,.decision b,.plan b,.report .between b,.evBar small,.evTop small,.report .challenge p) {color:var(--ui-muted)}
+  :root[data-ui] .reportTabs a {color:var(--ui-accent)}
+}

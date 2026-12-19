@@ -1,0 +1,27 @@
+# Keep the development area private. Only reviewed application source belongs in Git.
+/*
+!/.gitignore
+!/README.md
+!/src/
+/src/*
+!/src/*.js
+!/src/*.css
+!/src/*.json
+!/src/*.html
+!/src/*.cjs
+!/release/
+/release/*
+!/release/*.py
+!/release/启动寻策.command
+!/release/使用指南.md
+!/release/寻策.html
+!/tests/
+/tests/*
+!/tests/*.py
+!/tests/*.cjs
+**/node_modules/
+**/__pycache__/
+**/*.sqlite*
+**/*.db*
+**/.env*
+**/*credentials*
