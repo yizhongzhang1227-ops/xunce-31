@@ -1,0 +1,66 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>模型使用与引用 · 寻策 6.0</title><style>*{box-sizing:border-box}body{margin:0;background:#fff;font:16px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;color:#162844}header,main,footer{width:min(1110px,90%);margin:auto}header,header a,nav,.actions,.files,.row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}header{padding:23px 0 20px;justify-content:space-between;border-bottom:1px solid #d8e3f4}header a{font-size:24px;gap:10px;color:#13243d;font-weight:670}header span,small,footer{color:#4c607d;font-size:14px}a{color:#1e52bc;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}h1,h2,h3,p{margin:0}h1{font-size:clamp(35px,4.3vw,59px);line-height:1.25;letter-spacing:-.04em;margin:12px 0 20px;color:#14223e}h1 em{font-style:normal;color:#2458c6}.first{display:grid;grid-template-columns:54% 46%;align-items:center;padding:56px 0}.first p,.k{max-width:500px;color:#384d6f;font-size:17px}.tag,.n{color:#204eb7;font-weight:600;letter-spacing:.05em}.draw{background:linear-gradient(#9ebee326 1px,transparent 1px),linear-gradient(90deg,#9ebee326 1px,transparent 1px),#f0f6ff;background-size:26px 26px;position:relative;padding:52px 22px 44px}.draw span{position:absolute;left:22px;top:12px;color:#3a6099;font-size:14px}.draw img{width:100%;display:block;filter:drop-shadow(0 8px 12px #263c671b)}.actions{margin:24px 0 14px;gap:10px}.btn{padding:11px 19px;border-radius:6px;background:#2155c3;color:#fff;font-weight:570}.secondary{background:#ecf2ff;color:#1a4aa8}.section{border-top:1px solid #cad6e6;padding:32px 0 40px;scroll-margin-top:20px}h2{font-size:27px;line-height:1.35;margin:0 0 18px}.n{font-size:17px;margin-right:12px}.files a{padding:6px 12px;background:#edf4ff;border-radius:4px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px;margin-top:12px}.row{gap:8px;justify-content:space-between;padding:15px 0;border-bottom:1px solid #dbe3ef}.row span{color:#4d627e;font-size:15px}.row b{font-size:18px}footer{border-top:1px solid #cad6e6;padding:24px 0 48px}.row .ext{color:#204eb7}.screen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.screen img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;border:1px solid #d5deee;background:#f6f9fe;margin-bottom:8px}.clip{display:grid;grid-template-columns:1.8fr 1fr;gap:34px;align-items:center}video{width:100%;display:block;background:#eff4fa;aspect-ratio:16/9}article{overflow-wrap:anywhere;max-width:960px;margin:auto;padding:34px 0 80px}article h1{font-size:34px}article h2{margin-top:38px}article p,article h3,article pre{margin:15px 0}article table{border-collapse:collapse;display:block;overflow-x:auto}td,th{min-width:150px;padding:10px;border:1px solid #cedbeb;text-align:left}th{background:#eff4fc}code,pre{background:#eef3fa;padding:3px 5px;white-space:pre-wrap;font-size:14px}pre{padding:16px}.lead{margin:0 0 16px;color:#445a75}.time{display:block;padding:9px 0;border-bottom:1px solid #dbdfeb}.time b{font-variant-numeric:tabular-nums;margin-right:12px}@media(max-width:820px){.first,.grid,.clip{grid-template-columns:100%}.first{padding:32px 0;gap:23px}.draw{padding:43px 40px 16px}.screen{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.row span{font-size:14px}.files{gap:7px}header{gap:7px}.actions{margin-top:18px}.btn{padding:10px 12px}.section{padding:27px 0}h2{font-size:22px}header a{font-size:22px}body{font-size:15px}.clip{gap:14px}}
+</style><body><header><a href="./"><svg aria-hidden="true" width="33" height="33" viewBox="0 0 34 34"><rect width="34" height="34" rx="8" fill="#2456cf"></rect><path fill="white" d="M6 9H14L19 15 14 20Z M19 9H28L22 16H14Z M6 25 12 18H20L14 25Z M15 19 20 14 28 25H20Z"></path></svg>寻策 6.0</a><span>SAIG 2026　/　第 31 题　·　T06</span></header><main><article><h1>寻策 6.0 的模型使用与依据</h1>
+<p><strong>SAIG 2026 第 31 题 · 企业 AI 转型快速诊断</strong>　｜　<a href="https://github.com/yizhongzhang1227-ops/xunce-31/tree/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca">公开代码 3135ec2</a>　｜　核对日期 2026-12-19</p>
+<h2>哪一步用到了模型</h2>
+<p>无赛场授权时，访谈、初诊、资料核对、人日估算、供应商比价、本机续接及报告导出均可运行。要评估模型输出，请先区分本机计算、在线推理和历史回放。</p>
+<table>
+<thead>
+<tr>
+<th>入口与功能</th>
+<th>实际执行方式</th>
+<th>如何验明</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>新建诊断、10 问访谈</td>
+<td>本地规则从 9 类业务、27 个候选方案中筛选并排序。第 5 问由用户确认流程</td>
+<td>可在没有模型授权的环境中完成 10 问，查看 3 项建议及测算依据 [3]</td>
+</tr>
+<tr>
+<td>查公开资料</td>
+<td>程序检索企业名或读取所选 HTTPS 页面。可直接本机抽取。选择模型提取并确认后，才使用 <strong>DeepSeek-V4.1-Flash-1214</strong> [1]</td>
+<td>仅向抽取服务传送已预览的公开文字片段。本机重新核验引文能否定位到原文。网页检索本身会联网 [4]</td>
+</tr>
+<tr>
+<td>客户上传、访谈交叉核对</td>
+<td>本机解析文档，并比较企业、人数、预算等字段。无法自动判定的分歧交经办人复核</td>
+<td>对照来源、原文位置和访谈回答。同一份文件换名再上传不算第二份佐证 [4]</td>
+</tr>
+<tr>
+<td>「DeepSeek 设计方案」</td>
+<td>选用在线设计时，由 <strong>DeepSeek-V4.1-Flash-1214</strong> [1] 起草三项试点、负责人、验收条件与基础人日</td>
+<td>用户先看业务摘要，再确认发送。服务检查输出字段，工期和价格仍由本机公式计算 [3][5]</td>
+</tr>
+<tr>
+<td>「审查方案」「CEO 追问」</td>
+<td>默认 <strong>DeepSeek-V4.1-Flash-1214</strong> [1]，可在本次预览中改选 <strong>通义千问 Qwen4-Max</strong> [2]</td>
+<td>重新打开预览即恢复默认选项。可取消发送或使用本地核对。没有自动转投另一个模型 [5]</td>
+</tr>
+<tr>
+<td>「双模型复核记录」</td>
+<td>读取历史样例，原记录标注 DeepSeek V4.1 Flash 的方案及 Qwen4 Max 的复核与答复</td>
+<td>回放不发起本次推理，不能据此确认历史方案的精确快照或本次网络可用性 [6]</td>
+</tr>
+<tr>
+<td>项目档案、历史对比、报价比较、模拟试跑</td>
+<td>浏览器、本机 Python 服务和 SQLite 执行保存、版本差异、含税算术和规则校验</td>
+<td>20 条样单用于核验预设规则，不能当作大模型准确率或真实企业成效 [3][7]</td>
+</tr>
+</tbody></table>
+<h2>版本与验证边界</h2>
+<ul>
+<li><strong>DeepSeek</strong>。官方资料将 2026 年 12 月 14 日发布的版本称为 <code>DeepSeek-V4.1-Flash-1214</code>，官方 API 的滚动别名为 <code>deepseek-flash</code> [1]。本项目向赛场接口请求的标识是 <code>deepseek-v4.1-flash-1214</code> [5]。</li>
+<li><strong>通义千问</strong>。阿里云百炼公布的模型名为 <code>Qwen4-Max</code>，调用 ID 是 <code>qwen4-max</code> [2]。项目界面显示「Qwen4 Max」，仅在审查或追问中手动选用。该标识没有锁定具体日期的权重快照。</li>
+<li><strong>验证范围</strong>。本次检查了厂商文档、模型卡和本版源代码，并用模拟响应核验默认选择、切换、预览、取消和锁定。没有使用真实赛事额度，未向网关发送企业资料。厂商文档证明模型名和公开版本，无法独立证明赛场网关实际部署的权重、路由或当前可用性。服务响应若没有可用的模型名，程序会沿用请求标识。公开版不分发模型权重，也没有训练或微调步骤。</li>
+<li><strong>数据边界</strong>。联网请求需使用者自己的授权。公开资料的模型抽取与业务摘要的模型推理分开确认。上传文件和报价表不会自动整表提交，主动写入回答、摘要和追问的内容可能包含敏感信息，请先脱敏。禁止外发时启用「锁定本地」，并避免使用外部检索。模型输出只供人工审核，工具不写回 ERP，不自动报价或签约。</li>
+<li><strong>版本范围</strong>。公开代码不含本机桌面启动器、授权桥接程序或登录资料。本机增强版可额外使用已配置的本机授权桥接。开发阶段的代码辅助、测试脚本及宣传材料制作工具不在产品运行链路中。</li>
+</ul>
+<h2>参考资料</h2>
+<p>[1] DeepSeek，<a href="https://api-docs.deepseek.com/zh-cn/updates/">2026 年 12 月 14 日更新日志</a> 与 <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214">DeepSeek-V4.1-Flash-1214 官方模型卡</a>。用于核对版本名和官方接口别名。</p>
+<p>[2] 阿里云百炼，<a href="https://help.aliyun.com/zh/model-studio/qwen4-max">Qwen4-Max 模型能力与调用</a>。用于核对模型名称和调用 ID。</p>
+<p>[3] 寻策 6.0，<a href="https://github.com/yizhongzhang1227-ops/xunce-31/blob/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca/src/engine.js#L20-L83">本地推荐、10 问与工期测算</a>、<a href="https://github.com/yizhongzhang1227-ops/xunce-31/blob/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca/src/actions.js#L7-L19">计价设置</a>。</p>
+<p>[4] 寻策 6.0，<a href="https://github.com/yizhongzhang1227-ops/xunce-31/blob/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca/release/evidence.py#L78-L93">来源分流与提取确认</a>、<a href="https://github.com/yizhongzhang1227-ops/xunce-31/blob/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca/release/public_read.py#L129-L164">公开页抽取及原文核验</a>、<a href="https://github.com/yizhongzhang1227-ops/xunce-31/blob/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca/release/checks.py">字段核对</a>。</p>
+<p>[5] 寻策 6.0，<a href="https://github.com/yizhongzhang1227-ops/xunce-31/blob/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca/release/server.py#L13-L49">赛场接口与模型标识</a>、<a href="https://github.com/yizhongzhang1227-ops/xunce-31/blob/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca/release/server.py#L65-L76">请求校验</a>、<a href="https://github.com/yizhongzhang1227-ops/xunce-31/blob/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca/src/advisor.js#L130-L179">前端预览与选择</a>。</p>
+<p>[6] 寻策 6.0，<a href="https://github.com/yizhongzhang1227-ops/xunce-31/blob/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca/src/final-replay.json#L60-L72">历史回放数据</a>、<a href="https://github.com/yizhongzhang1227-ops/xunce-31/blob/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca/src/advisor.js#L193-L199">回放读取逻辑</a>。</p>
+<p>[7] 寻策 6.0，<a href="https://github.com/yizhongzhang1227-ops/xunce-31/blob/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca/release/archive_store.py">本机档案</a>、<a href="https://github.com/yizhongzhang1227-ops/xunce-31/blob/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca/src/projects.js">版本对比</a>、<a href="https://github.com/yizhongzhang1227-ops/xunce-31/blob/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca/src/vendors.js">供应商比价</a>、<a href="https://github.com/yizhongzhang1227-ops/xunce-31/blob/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca/src/simulation.js">模拟验收</a>。</p>
+<a href="./">返回评审首页</a></article></main><footer>寻策 6.0　·　企业 AI 转型快速诊断　 /　 <a href="https://github.com/yizhongzhang1227-ops/xunce-31/tree/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca">源代码 3135ec2</a>　/　虚构企业与模拟数据，报价仅供评估。宣传配图由 AI 辅助生成。</footer></body></html>

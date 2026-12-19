@@ -1,0 +1,178 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>运行与测试 · 寻策 6.0</title><style>*{box-sizing:border-box}body{margin:0;background:#fff;font:16px/1.72 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft Yahei",sans-serif;color:#162844}header,main,footer{width:min(1110px,90%);margin:auto}header,header a,nav,.actions,.files,.row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}header{padding:23px 0 20px;justify-content:space-between;border-bottom:1px solid #d8e3f4}header a{font-size:24px;gap:10px;color:#13243d;font-weight:670}header span,small,footer{color:#4c607d;font-size:14px}a{color:#1e52bc;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}h1,h2,h3,p{margin:0}h1{font-size:clamp(35px,4.3vw,59px);line-height:1.25;letter-spacing:-.04em;margin:12px 0 20px;color:#14223e}h1 em{font-style:normal;color:#2458c6}.first{display:grid;grid-template-columns:54% 46%;align-items:center;padding:56px 0}.first p,.k{max-width:500px;color:#384d6f;font-size:17px}.tag,.n{color:#204eb7;font-weight:600;letter-spacing:.05em}.draw{background:linear-gradient(#9ebee326 1px,transparent 1px),linear-gradient(90deg,#9ebee326 1px,transparent 1px),#f0f6ff;background-size:26px 26px;position:relative;padding:52px 22px 44px}.draw span{position:absolute;left:22px;top:12px;color:#3a6099;font-size:14px}.draw img{width:100%;display:block;filter:drop-shadow(0 8px 12px #263c671b)}.actions{margin:24px 0 14px;gap:10px}.btn{padding:11px 19px;border-radius:6px;background:#2155c3;color:#fff;font-weight:570}.secondary{background:#ecf2ff;color:#1a4aa8}.section{border-top:1px solid #cad6e6;padding:32px 0 40px;scroll-margin-top:20px}h2{font-size:27px;line-height:1.35;margin:0 0 18px}.n{font-size:17px;margin-right:12px}.files a{padding:6px 12px;background:#edf4ff;border-radius:4px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px;margin-top:12px}.row{gap:8px;justify-content:space-between;padding:15px 0;border-bottom:1px solid #dbe3ef}.row span{color:#4d627e;font-size:15px}.row b{font-size:18px}footer{border-top:1px solid #cad6e6;padding:24px 0 48px}.row .ext{color:#204eb7}.screen{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}.screen img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;border:1px solid #d5deee;background:#f6f9fe;margin-bottom:8px}.clip{display:grid;grid-template-columns:1.8fr 1fr;gap:34px;align-items:center}video{width:100%;display:block;background:#eff4fa;aspect-ratio:16/9}article{overflow-wrap:anywhere;max-width:960px;margin:auto;padding:34px 0 80px}article h1{font-size:34px}article h2{margin-top:38px}article p,article h3,article pre{margin:15px 0}article table{border-collapse:collapse;display:block;overflow-x:auto}td,th{min-width:150px;padding:10px;border:1px solid #cedbeb;text-align:left}th{background:#eff4fc}code,pre{background:#eef3fa;padding:3px 5px;white-space:pre-wrap;font-size:14px}pre{padding:16px}.lead{margin:0 0 16px;color:#445a75}.time{display:block;padding:9px 0;border-bottom:1px solid #dbdfeb}.time b{font-variant-numeric:tabular-nums;margin-right:12px}@media(max-width:820px){.first,.grid,.clip{grid-template-columns:100%}.first{padding:32px 0;gap:23px}.draw{padding:43px 40px 16px}.screen{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.row span{font-size:14px}.files{gap:7px}header{gap:7px}.actions{margin-top:18px}.btn{padding:10px 12px}.section{padding:27px 0}h2{font-size:22px}header a{font-size:22px}body{font-size:15px}.clip{gap:14px}}
+</style><body><header><a href="./"><svg aria-hidden="true" width="33" height="33" viewBox="0 0 34 34"><rect width="34" height="34" rx="8" fill="#2456cf"></rect><path fill="white" d="M6 9H14L19 15 14 20Z M19 9H28L22 16H14Z M6 25 12 18H20L14 25Z M15 19 20 14 28 25H20Z"></path></svg>寻策 6.0</a><span>SAIG 2026　/　第 31 题　·　T06</span></header><main><article><h1>寻策 6.0 · 运行与验收</h1>
+<p>SAIG 2026 第 31 题「企业 AI 转型快速诊断」　｜　数命 SPU 社区 · T06　｜　<a href="https://github.com/yizhongzhang1227-ops/xunce-31/tree/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca">实测源码 3135ec2</a></p>
+<p><strong>先看一个决定。</strong> 澄野工业泵业想让 AI 帮忙复核询价单。负责人说预算上限为 2 万元，财务确认单只批了 1.5 万元。按书面口径重算，首项人工费上限超出预算 1,200 元。采购因此先为单项试点询价，不直接签约。企业、岗位、文档、样单和供应商报价均为虚构示例。</p>
+<h2>从源码启动</h2>
+<p>下载上述版本并解压。在含 <code>README.md</code> 的根目录执行以下命令。需要 Python 3.9 或以上版本和现代浏览器。仓库已附构建完成的网页，本机诊断无需安装 Node.js、外部数据库、桌面应用或模型权重。</p>
+<pre><code class="language-sh">python3 -B release/server.py
+</code></pre>
+<p>在本机浏览器打开 <code>http://127.0.0.1:18333/</code>。Windows 可用 <code>py -3 -B release/server.py</code>。Mac 也可双击 <code>release/启动寻策.command</code>。使用源码版期间保留终端，按 Ctrl+C 停止服务。重启时使用同一数据目录即可接续。</p>
+<ul>
+<li><p>为避免与已有服务或个人资料混用，macOS / Linux 可在首次演示时<strong>改用下方命令</strong>。每次从相同路径运行即可重开同一演示库，如需全新演示请更换目录名。访问 <code>http://127.0.0.1:19631/</code>。</p>
+<pre><code class="language-sh">XUNCE_DATA_DIR=&quot;$HOME/xunce-demo-31&quot; XUNCE_PORT=19631 python3 -B release/server.py
+</code></pre>
+</li>
+<li><p>网页用 HTML、CSS 和 JavaScript 实现，Python 标准库提供本机服务，SQLite 保存项目记录。只监听本机。单独双击 <code>release/寻策.html</code> 可做离线初诊和导出，但不能验证本机自动续接、服务端资料解析和在线推理。</p>
+</li>
+<li><p>新建测试项目只填脱敏数据。已确认的访谈、提取内容、版本、报告及报价会保存在本机用户目录，数据库未另行加密。导出报告前请检查其中的摘录。Windows、Linux 等环境如需读取文字型 PDF，需让当前 Python 可在隔离模式下导入 <code>pypdf</code>。普通访谈和 PDF 报告导出无需该包。</p>
+</li>
+<li><p>在线方案与模型审查属于可选功能，需本人有权使用的赛事接口和可用额度。未配置时照常测试本机流程。公开代码不含桌面版 <code>.app</code> 或授权桥接程序。模型、历史回放和数据边界见《AI与引用》。</p>
+</li>
+</ul>
+<h2>按订单验收</h2>
+<table>
+<thead>
+<tr>
+<th>验收项</th>
+<th>操作和可观察结果</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>对话不超过 10 问</td>
+<td>点「新建诊断」。依次回答企业、业务、团队、难点，手选流程，再填业务量、工具、可用资料、审批岗位、试点限制。第 10 问提交后出现报告，后续复核和追问可跳过。</td>
+</tr>
+<tr>
+<td>20 分钟内出报告</td>
+<td>材料备齐时，建议用前 10 分钟完成访谈，5 分钟核实差异，余下 5 分钟检查费用、责任人与验收方法并下载。现场可从点击「新建诊断」开始独立计时。本机初诊无需等待联网模型。自动操作耗时见下文，人工访谈仍取决于材料完整性。</td>
+</tr>
+<tr>
+<td>现状和 3 项可落地的建议</td>
+<td>先看企业现状，再看试点方案对照。逐项点「看做法」，检查所需资料、处理动作、输出、责任人、异常处置与验收标准。三项是供选择的建议，不默认打包采购。</td>
+</tr>
+<tr>
+<td>工期、价格区间及依据</td>
+<td>打开「人日明细」核对四个阶段，点「计价设置」替换费率或其他费用，再核对预算结论。计算示例见下节。</td>
+</tr>
+<tr>
+<td>报告可下载</td>
+<td>点击「下载 PDF」或「导出网页」。PDF 用于查看与打印，网页便于复制文字。打开下载成品，核对公司、三项建议、工期、报价与验收条件。</td>
+</tr>
+<tr>
+<td>三家虚构企业、样例报告</td>
+<td>在工作台「行业案例」逐家点「查看报告」。按下表核对样例，也可点「带入访谈」更改回答后复算。</td>
+</tr>
+<tr>
+<td>五分钟演示和五张截图</td>
+<td>按下方演示路线操作。配套五张关键截图另附，涵盖前端操作和后端核验。</td>
+</tr>
+</tbody></table>
+<h3>三份样例可以复算什么</h3>
+<p>每份标准 PDF 共 4 页，依次为企业现状、三项建议、工期与费用、试点决策依据。表中工期和人工费仅指排在第一的建议。工业泵案例另附三方核对及供应商报价版本。</p>
+<table>
+<thead>
+<tr>
+<th>企业</th>
+<th>首项建议和落地动作</th>
+<th>首项工期</th>
+<th>实施人工费</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>麦岚烘焙</td>
+<td>次日排产助手。比对分时销量、预订和库存，节假日交主管复核</td>
+<td>9–11 个工作日</td>
+<td>10,800–19,800 元</td>
+</tr>
+<tr>
+<td>砺湾精工</td>
+<td>出货资料核验助手。核对批次与出货资料，异常交经办岗位处理</td>
+<td>11–14 个工作日</td>
+<td>13,200–25,200 元</td>
+</tr>
+<tr>
+<td>汀桥展陈</td>
+<td>变更追踪助手。按时间比对改稿记录与上一版点位表，口头变更留待确认</td>
+<td>8–10 个工作日</td>
+<td>9,600–18,000 元</td>
+</tr>
+</tbody></table>
+<h2>现场五分钟演示</h2>
+<table>
+<thead>
+<tr>
+<th>时间</th>
+<th>操作</th>
+<th>预期看到</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>0:00–0:50</td>
+<td>工作台选澄野工业泵业「进入访谈」。点「查看核对」，打开员工人数，填写模拟依据「公开数字含外协，本次按本部在岗 65 人」，确认保留记录。回到访谈点「保存修改」</td>
+<td>初诊写入本机。总预算仍有分歧，显示「资料待核」</td>
+</tr>
+<tr>
+<td>0:50–1:40</td>
+<td>在来源核对中点「总预算」，比较口头回答与确认单。点「修改访谈回答」，只把总预算从 2 万元改为 1.5 万元，保留 10 个工作日和数据限制</td>
+<td>报告变为「暂缓立项」，显示超支 1,200 元</td>
+</tr>
+<tr>
+<td>1:40–2:25</td>
+<td>点「版本对比」，选首次诊断和访谈更新。取消勾选「只看变化」，再导出对照表</td>
+<td>首项上限均为 16,200 元。剩余 3,800 元变成超支 1,200 元</td>
+</tr>
+<tr>
+<td>2:25–3:30</td>
+<td>进入「供应商报价」，载入虚构样例。选「首项试点」，计费期从 1 个月切至 12 个月</td>
+<td>两家同范围报价排名互换，三项合计报价单列。杉禾报 8 个工作日，朝渡报 12 个工作日</td>
+</tr>
+<tr>
+<td>3:30–4:15</td>
+<td>展开「首单试跑」，对照 B02 与 B03、材料附加费和毛利底线，再运行 20 条样单</td>
+<td>错版、漏费、低毛利各有拦截理由。批量结果与 20 条预设判断逐项一致</td>
+</tr>
+<tr>
+<td>4:15–5:00</td>
+<td>下载 PDF，打开末页报价表。待「已保存到本机」后关闭页面，重新打开同一地址，再进入「项目档案」</td>
+<td>自动接回当前项目，可查看历史版本和三份报价。先做脱敏样单，实际验收后再报批</td>
+</tr>
+</tbody></table>
+<h2>工期和价格怎样得到</h2>
+<p><strong>内部人工估算。</strong> 默认假设单人每天 8 小时，综合小时费率 150–225 元，即每人日 1,200–1,800 元。费率用于演示，可按企业实际核算替换。系统按资料整理、开发、对接、测试培训四阶段累加基础人日，依资料、接口和隔离要求追加人日，再逐项预留 20% 并向上取整。三项同时选择时按单人串行求和。</p>
+<p>澄野首项共 1 + 3 + 0 + 3 = 7 人日。上限按 7 × 1.2 向上取整为 9 人日。低值为 7 × 1,200 = 8,400 元，高值为 9 × 1,800 = 16,200 元。该区间未含税费、采购、部署、模型用量与运维。未确认的额外成本应留空。已确定的其他费用上限可加入首期预算检查。</p>
+<p><strong>外部含税报价。</strong> 交付范围、计费月数、税费口径一致后再排序。杉禾报价已含税，全年为 9,800 + 600 + 160 × 12 = 12,320 元。朝渡另计 6% 税费，全年为（8,800 + 650 + 470 × 12）× 1.06 = 15,995.40 元。朝渡首月低 44.80 元，全年高 3,675.40 元，且工期超过 10 个工作日的期限。津桥报价含三个试点，不参与首项排序。</p>
+<p>两类费用分别评估，不直接相加。报价差只比较给定假设下的采购成本。<strong>不承诺收益、节约比例或回本时间。</strong> 工具不自动对外报价、签约或写回生产系统。</p>
+<h2>独立实测与已知限制</h2>
+<p>2026-12-19 在 macOS 的独立源码副本运行，使用 Python 3.12.16、Node.js 24.24.0、Playwright 1.62.1 和无头 Chromium。测试使用新建的演示库、虚构输入和受控网络条件。没有连接业务库或调用付费模型。</p>
+<table>
+<thead>
+<tr>
+<th>测试</th>
+<th>本次观察</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>构建失败复现与修复</td>
+<td>在修复前的构建脚本上取消自定义输出目录，写入 <code>undefined/寻策.html</code> 时出现 ENOENT。当前脚本默认输出到 <code>release</code>，并从依赖中查找图标授权声明。同样条件重建成功，网页与发布件 SHA-256 相同。</td>
+</tr>
+<tr>
+<td>模型选择和保护</td>
+<td>4 组单元测试通过。覆盖默认模型、一次性手选、未确认请求与不支持的模型、历史回放。模型返回值由测试替身提供。</td>
+</tr>
+<tr>
+<td>界面与锁定</td>
+<td>320、390、768、1280 像素四档宽度的页面和预览框通过检查。档案内可切换外观，刷新后保留选择。确认前没有发起模型请求，手选仅影响当次调用。</td>
+</tr>
+<tr>
+<td>10 问到下载</td>
+<td>四家虚构企业分别从空白逐题输入，无预填或跳问，各生成 3 项建议和可打开的 4 页 PDF。工作台已加载后，从点「新建诊断」到报告可见实测 0.514–0.670 秒，计入保存等待和 PDF 下载为 1.166–1.392 秒。每家各测一次。该用时仅反映自动输入和本机处理，不包括人工思考、资料准备和在线调用。</td>
+</tr>
+<tr>
+<td>预算、报价与续接</td>
+<td>三方核对后导出版本差异、含税报价 CSV 和 7 页 PDF。首月与全年排序符合手算结果。停止并重启本机服务后仍保留修订预算和三家报价。未发送的访谈草稿刷新后恢复。</td>
+</tr>
+<tr>
+<td>边界与异常</td>
+<td>低档费率高于高档时禁止应用。首项人工上限 16,200 元加 3,801 元其他费用，比 2 万元预算多 1 元。基础成本由 7,600 调至 7,600.01 元后模拟签核失效。TXT 预填 9 项，再由用户选择流程，同一内容换名上传未重复计入。</td>
+</tr>
+</tbody></table>
+<p>20 条模拟样单包括三类异常各 4 条和正常 8 条，实测漏拦 0/12、误报 0/8。该结果仅验证内置规则与预设样例一致。上线前仍须用授权数据另测，并由责任人复核。扫描文档需要先转成可选中文字。文件解析、公开来源摘录和预算分歧均可能需要人工补证。</p>
+<h3>可选的源码复测</h3>
+<p>仅在修改前端或复跑开发测试时需要以下依赖。使用 Node.js 22 或以上版本，在源码根目录运行。两组自动测试使用模拟模型结果，其余业务验收可按上文操作。</p>
+<pre><code class="language-sh">npm install --no-save --no-package-lock lucide@1.8.0 playwright@1.62.1
+npx playwright install chromium
+(cd src &amp;&amp; node build.cjs)
+python3 -B tests/model_routes.py
+node tests/appearance.cjs
+</code></pre>
+<p>实测网页 <code>release/寻策.html</code> 的 SHA-256 为 <code>a0bc0ee84e279aa000440d0dad780d13c3ed0cd85665e675e5a5aef2b11bb389</code>。</p>
+<a href="./">返回评审首页</a></article></main><footer>寻策 6.0　·　企业 AI 转型快速诊断　 /　 <a href="https://github.com/yizhongzhang1227-ops/xunce-31/tree/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca">源代码 3135ec2</a>　/　虚构企业与模拟数据，报价仅供评估。宣传配图由 AI 辅助生成。</footer></body></html>
