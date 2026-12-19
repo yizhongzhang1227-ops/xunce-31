@@ -1,5 +1,11 @@
 # 寻策 6.0　企业诊断与报价比较
 
+**[第 31 题评审入口](https://yizhongzhang1227-ops.github.io/xunce-31/index.html)**　·　[在线试用](https://yizhongzhang1227-ops.github.io/xunce-31/try.html)　·　[验收录屏 04:10](https://yizhongzhang1227-ops.github.io/xunce-31/xunce-31.mp4)　·　[源码、报告与截图](https://yizhongzhang1227-ops.github.io/xunce-31/xunce-31-bundle.zip)
+
+[交付代码 3135ec2](https://github.com/yizhongzhang1227-ops/xunce-31/tree/3135ec21e0c4bcbdfc9c169a7d1777a37a3f7bca)　·　[运行与验收记录](https://yizhongzhang1227-ops.github.io/xunce-31/test.html)　·　[模型使用与引用](https://yizhongzhang1227-ops.github.io/xunce-31/ai.html)
+
+在线试用可完成访谈、初诊、比价和 PDF 导出。需要自动续接与版本对比时，请下载源码并启动本机服务。实录和报告均使用虚构数据，后台图为隔离测试库的只读查询。录屏展示的初诊使用本机规则，没有调用线上模型。
+
 根据十个访谈问题整理候选方案，核对预算、资料来源和验收条件。支持同一企业多个项目、修订记录与供应商报价比较。界面提供跟随系统、固定浅色、固定深色和原生风格。
 
 ## 启动
